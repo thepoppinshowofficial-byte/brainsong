@@ -1,0 +1,11 @@
+{
+  "slug": "autumn-silhouette-2026",
+  "question": "Which silhouette are you actually wearing this season?",
+  "note": "One vote per reader. Results update live.",
+  "options": [
+    { "key": "long-line", "label": "The long-line coat" },
+    { "key": "wide-trouser", "label": "Wide, unhemmed trouser" },
+    { "key": "second-skin", "label": "Second-skin knit" },
+    { "key": "borrowed", "label": "Something borrowed and too big" }
+  ]
+}

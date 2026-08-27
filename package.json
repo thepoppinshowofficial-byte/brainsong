@@ -1,0 +1,18 @@
+{
+  "name": "the-seam",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Seam — an independent journal of fashion, craft and the clothing trade.",
+  "scripts": {
+    "build": "node tools/build-site.mjs",
+    "db:generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "@netlify/database": "^1.1.0",
+    "drizzle-orm": "^1.0.0-beta.22"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^1.0.0-beta.22"
+  }
+}
