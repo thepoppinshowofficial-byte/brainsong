@@ -1,0 +1,13 @@
+node_modules/
+dist/
+deno.lock
+
+# Netlify CLI local state and dev-server caches
+.netlify/state.json
+.netlify/functions-serve/
+.netlify/functions-internal/
+.netlify/blobs-serve/
+.netlify/db/
+.netlify/v1/
+
+.DS_Store
